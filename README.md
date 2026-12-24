@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hello there, I'm MichaelSpencerTech 🪐
 
-<!--
-**MichaelSpencerTech/MichaelSpencerTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · Serbian & Turkish
 
-Here are some ideas to get you started:
+I'm a data engineer. Writing software, learning in public. Writing from Brussels Belgium.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+
+- JavaScript & React
+- Julia
+- Python & pandas
+- Python, Go & Rust
+- Perl
+- HTML & CSS
+
+## About me
+
+- 🌱 Learning Latvian and French
+- 📍 Based in Brussels Belgium
+
+_Always happy to talk shop._
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
